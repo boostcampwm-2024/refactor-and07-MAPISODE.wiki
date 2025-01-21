@@ -1,1 +1,4 @@
-.
+### 🗓️ 주간 계획
+---
+- [2️⃣ 2주차 주간 계획](https://github.com/boostcampwm-2024/refactor-and07-MAPISODE/wiki/2%EF%B8%8F%E2%83%A3-2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
+- [3️⃣ 3주차 주간 계획](https://github.com/boostcampwm-2024/refactor-and07-MAPISODE/wiki/3%EF%B8%8F%E2%83%A3-3%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
