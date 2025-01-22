@@ -10,3 +10,5 @@
 ## 📜 기술 문서
 
 - [📝 MVVM 패턴](https://github.com/boostcampwm-2024/refactor-and07-MAPISODE/wiki/%F0%9F%93%84-MVVM-%ED%8C%A8%ED%84%B4)
+
+- [📝 UDF 패턴](https://github.com/boostcampwm-2024/refactor-and07-MAPISODE/wiki/UDF-%ED%8C%A8%ED%84%B4)
