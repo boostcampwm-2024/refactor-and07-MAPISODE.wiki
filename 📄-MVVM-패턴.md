@@ -42,7 +42,7 @@
 <img width="684" alt="4" src="https://github.com/user-attachments/assets/d313798f-1444-456d-828e-64eb77d2e88e" />
 <br><br>
 
-- WPF의 MVVM이 나타나는 글에서는 ViewModel이란 언급 없이 PM 만을 언급하지만 이는 MVVM 패턴이라 봐도 무방
+- WPF의 MVVM을 잘 설명한 글에서는 ViewModel이란 언급 없이 PM 만을 언급하지만 이는 MVVM 패턴이라 봐도 무방
     - 좀 더 포괄적인 개념을 갖는 패턴을 언급하고 싶었던 것이 아닐까 추측
 
 <br>
