@@ -7,12 +7,12 @@
 
 - [📝 멘토링 내용 정리](https://github.com/boostcampwm-2024/refactor-and07-MAPISODE/wiki/%F0%9F%A4%96-AI-%EB%A9%98%ED%86%A0%EB%A7%81)
 
-## 📜 기술 문서
+## 📜 CS 기술 문서
 
 - [📝 MVVM 패턴](https://github.com/boostcampwm-2024/refactor-and07-MAPISODE/wiki/%F0%9F%93%84-MVVM-%ED%8C%A8%ED%84%B4)
 
 - [📝 UDF 패턴](https://github.com/boostcampwm-2024/refactor-and07-MAPISODE/wiki/UDF-%ED%8C%A8%ED%84%B4)
 
-## 🦾 기술 문서
+## 🦾 AI 기술 문서
 
 - [🏙️ Object Detection ‐ Media Pipe](https://github.com/boostcampwm-2024/refactor-and07-MAPISODE/wiki/Object-Detection-%E2%80%90-Media-Pipe)
