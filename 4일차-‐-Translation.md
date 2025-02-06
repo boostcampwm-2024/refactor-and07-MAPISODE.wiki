@@ -1,8 +1,9 @@
-# 4일차 - Translation
 
-날짜: 2025/02/06
 
 ## 후보
+
+* 줄글 번역!
+* On-Device
 
 1. TranslationManager
 
