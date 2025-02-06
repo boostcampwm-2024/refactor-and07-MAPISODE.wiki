@@ -18,3 +18,5 @@
 - [🏙️ Object Detection ‐ Media Pipe](https://github.com/boostcampwm-2024/refactor-and07-MAPISODE/wiki/Object-Detection-%E2%80%90-Media-Pipe)
 - [💬 LLM ‐ Media Pipe](https://github.com/boostcampwm-2024/refactor-and07-MAPISODE/wiki/2%EC%9D%BC%EC%B0%A8-%E2%80%90-LLM-on%E2%80%90Device-%EA%B5%AC%ED%98%84)
 - [🎑 Image Captioning](https://github.com/boostcampwm-2024/refactor-and07-MAPISODE/wiki/3%EC%9D%BC%EC%B0%A8-%E2%80%90-Image-Captioning)
+- [✏️ Translation](https://github.com/boostcampwm-2024/refactor-and07-MAPISODE/wiki/4%EC%9D%BC%EC%B0%A8-%E2%80%90-Translation)
+
